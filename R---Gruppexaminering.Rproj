@@ -6,7 +6,11 @@ AlwaysSaveHistory: Default
 
 EnableCodeIndexing: Yes
 UseSpacesForTab: Yes
+<<<<<<< HEAD
 NumSpacesForTab: 2
+=======
+NumSpacesForTab: 4
+>>>>>>> 6a60f06601fd430844337d9d41fc023d49112c69
 Encoding: UTF-8
 
 RnwWeave: Sweave
